@@ -44,5 +44,5 @@ Quantitative finance and algorithmic trading, macroeconomics, and applied resear
 
 ## Contact
 
-- LinkedIn: [your-linkedin-url]
-- Email: [your-email]
+- LinkedIn: https://www.linkedin.com/in/abdelbaseer-shaheen-b078721a2/
+- Email: abdelbaseershaheen4553@gmail.com
